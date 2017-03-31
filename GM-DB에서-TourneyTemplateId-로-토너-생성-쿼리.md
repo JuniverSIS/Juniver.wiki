@@ -1,4 +1,4 @@
-```
+``` mssql
 declare @startTime      datetime = DATEADD(MINUTE, 10, GETUTCDATE())
 declare @announceTime   datetime = DATEADD(HOUR, -1, GETUTCDATE())
 declare @registerTime   datetime = DATEADD(HOUR, -1, GETUTCDATE())
