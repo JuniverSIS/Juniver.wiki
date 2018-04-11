@@ -2,7 +2,8 @@ remote branch name: dylan, origin
 
 ### local branch 삭제
 git branch -d <branch_name>
-git branch -D <branch_name>
+
+git branch -D <branch_name> (force)
 
 ### remote branch 삭제
 https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely
