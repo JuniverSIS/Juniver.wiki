@@ -10,13 +10,13 @@ git branch -D <branch_name> (force)
 
 ----
 
-### remote branch 삭제
-https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely
-
-git push -d <remote_name> <branch_name>
+### remote branch list
+git remote show dylan
 
 ### remote update
 git remote update dylan --prune
 
-### remote branch list
-git remote show dylan
+### remote branch 삭제
+https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely
+
+git push -d <remote_name> <branch_name>
