@@ -55,6 +55,7 @@ Function Set-OSCDesktopColor
 Set-OSCDesktopColor
 ```
 
+Test      : 3, 131, 135 (청녹색)
 Stage     : 229, 115, 0 (주황색)
 Production: 184, 40, 50 (어두운 빨강)
 
