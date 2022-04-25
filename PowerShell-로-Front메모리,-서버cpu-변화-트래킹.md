@@ -15,7 +15,7 @@ while (1)
 {
    Get-WmiObject Win32_Processor -ComputerName dylanjang-pc4 | 
         Select  @{n="DateTime(UTC+0)";e={[DateTime]::UtcNow.ToString('u').Replace('Z', '')}} `
-                , LoadPercentage
+                , @{n="CPU(%)";e={($_.LoadPercentage)}}
 
     Start-Sleep -s 5
 }
